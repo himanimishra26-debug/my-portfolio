@@ -605,3 +605,10 @@ footer {
 .btn-resume:hover {
   background: #c9694f;
 }
+
+.skill-group-title {
+  margin: 40px 0 16px;
+  font-size: 1.2rem;
+  text-align: center;
+  color: inherit;
+}
